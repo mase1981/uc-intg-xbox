@@ -17,8 +17,8 @@ classifiers = [
     "Topic :: Home Automation",
 ]
 dependencies = [
-    "ucapi-framework>=1.9.7",
-    "ucapi>=0.7.0",
+    "ucapi-framework>=1.10.0",
+    "ucapi>=0.8.0",
     "python-xbox==0.3.0",
     "pydantic>=2.0.0",
     "httpx",
